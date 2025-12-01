@@ -1,9 +1,9 @@
 # Sistema Acadêmico em Java
 
-## Overview
+## Introdução
 Sistema acadêmico desenvolvido em Java puro demonstrando conceitos de Programação Orientada a Objetos como herança, polimorfismo, classes abstratas e interfaces.
 
-## Project Structure
+## Estrutura do projeto
 ```
 src/
 └── br/
@@ -47,7 +47,8 @@ O projeto é compilado e executado com o seguinte comando:
 ```bash
 javac -d bin src/br/edu/sistema/*.java ; java -cp bin br.edu.sistema.Main
 (PowerShell)
-javac -d bin src/br/edu/sistema/*.java && java -cp bin br.edu.sistema.Main   (MacOS e Linux)
+javac -d bin src/br/edu/sistema/*.java && java -cp bin br.edu.sistema.Main  
+(MacOS e Linux)
 ```
 
 ## Dependencias
